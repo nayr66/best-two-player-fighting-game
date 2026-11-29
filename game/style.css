@@ -1,0 +1,68 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #0b0e1a;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  display: flex; justify-content: center; align-items: flex-start;
+  min-height: 100vh; padding: 18px 0;
+}
+#wrap { position: relative; width: 1280px; }
+#game {
+  display: block; width: 1280px; height: 720px;
+  border: 3px solid #2a3358; border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0,0,0,.6);
+  background: #141a33;
+}
+#bar {
+  position: absolute; top: 14px; left: 18px; right: 18px;
+  display: flex; align-items: flex-start; gap: 14px;
+  pointer-events: none;
+}
+.side { flex: 1; }
+#p2bar .name { text-align: right; }
+#p2bar .hp { transform: scaleX(-1); }
+#p2bar .pips { text-align: right; }
+.name {
+  color: #fff; font-weight: 900; font-size: 22px; letter-spacing: 2px;
+  text-shadow: 2px 2px 0 #000, -1px -1px 0 #000;
+  margin-bottom: 4px;
+}
+.hp {
+  position: relative; height: 22px; background: #1a0f14;
+  border: 2px solid #e8ecff; border-radius: 5px; overflow: hidden;
+}
+.hpfill {
+  position: absolute; inset: 0; width: 100%; z-index: 1;
+  background: linear-gradient(180deg, #ffe45e, #ffb52e 55%, #ff7a1a);
+  transition: width .12s linear;
+}
+.hpchip {
+  position: absolute; inset: 0; width: 100%; z-index: 0;
+  background: #ff3b57; opacity: .85;
+  transition: width .7s ease .35s;
+}
+.pips { margin-top: 5px; }
+.pips span {
+  display: inline-block; width: 16px; height: 16px; margin-right: 6px;
+  border: 2px solid #e8ecff; border-radius: 50%; background: transparent;
+}
+.pips span.won { background: #ffd83d; box-shadow: 0 0 8px #ffd83d; }
+#clock { text-align: center; min-width: 110px; }
+#timer {
+  color: #fff; font-size: 40px; font-weight: 900; line-height: 1;
+  text-shadow: 3px 3px 0 #000;
+}
+#round {
+  color: #ffd83d; font-size: 14px; font-weight: 900; letter-spacing: 2px;
+  text-shadow: 2px 2px 0 #000; margin-top: 2px;
+}
+#banner {
+  position: absolute; top: 240px; left: 0; right: 0; text-align: center;
+  color: #fff; font-size: 84px; font-weight: 900; letter-spacing: 4px;
+  text-shadow: 5px 5px 0 #b3122e, -2px -2px 0 #000, 0 0 34px rgba(255,60,60,.55);
+  pointer-events: none; opacity: 0; transition: opacity .15s;
+}
+#banner.show { opacity: 1; }
+#help {
+  color: #9fb0e8; font-size: 14px; text-align: center; margin-top: 10px;
+}
+#help b { color: #fff; }

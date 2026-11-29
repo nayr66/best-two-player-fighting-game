@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clash Arena — Two-Player Fighting</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="bar">
+    <div class="side" id="p1bar">
+      <div class="name" id="p1name">KORO</div>
+      <div class="hp"><div class="hpfill" id="p1hp"></div><div class="hpchip" id="p1chip"></div></div>
+      <div class="pips" id="p1pips"><span></span><span></span></div>
+    </div>
+    <div id="clock"><div id="timer">99</div><div id="round">ROUND 1</div></div>
+    <div class="side" id="p2bar">
+      <div class="name" id="p2name">VESK</div>
+      <div class="hp"><div class="hpfill" id="p2hp"></div><div class="hpchip" id="p2chip"></div></div>
+      <div class="pips" id="p2pips"><span></span><span></span></div>
+    </div>
+  </div>
+  <div id="banner"></div>
+  <div id="help">
+    <b>P1</b> A/D move · W jump · S crouch · F punch · G kick · H block
+    &nbsp;|&nbsp; <b>P2</b> ←/→ move · ↑ jump · ↓ crouch · K punch · L kick · ; block
+    &nbsp;|&nbsp; <b>C</b> CPU on/off · <b>R</b> rematch
+  </div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/moves.js"></script>
+<script src="src/fighter.js"></script>
+<script src="src/world.js"></script>
+<script src="src/render.js"></script>
+<script src="src/input.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
