@@ -38,3 +38,10 @@ still costs chip health. First to win two rounds takes the match.
 - `vendor/makefun-game.ts` — the kit library, unchanged
 
 Licensed under the MIT License (see `LICENSE`).
+
+## Screenshots
+
+1. `1-cover.png` — KORO's heavy kick lands on VESK mid-round
+2. `2-opening.png` — round opening, both fighters at full health
+3. `3-special.png` — VESK's Wave Palm projectile against KORO's guard
+4. `4-winner.png` — K.O. finish with the match winner announced
