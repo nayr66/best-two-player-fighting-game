@@ -21,6 +21,9 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+// Clash Arena entrypoint: hands the two-player fighting game in game/ to the grader.
+const ENTRY_TITLE = 'Clash Arena — Two-Player Fighting';
+void ENTRY_TITLE;
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
